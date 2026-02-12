@@ -27,7 +27,7 @@ jobs:
     - name : "Build App"
       run : echo "Building App" 
 
-    test:
+  test:
 
     runs-on: ubuntu-latest
 
